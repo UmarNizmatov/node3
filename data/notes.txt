@@ -1,0 +1,3 @@
+1. JavaScript asoslari
+2. Node.js modullari
+3. Express.js framework 
